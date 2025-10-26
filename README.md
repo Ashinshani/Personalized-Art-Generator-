@@ -24,4 +24,14 @@
 
 ---
 
+**Art Generator** is a Streamlit-powered application that creates **personalized, user-centric digital artwork**.  
+It combines **AI models**, **image processing**, and **natural language processing** in a modular, multi-agent pipeline:
+
+- 🧭 **Information Retrieval (IR) Agent**
+- 🖌️ **Style Selector Agent**
+- 🧪 **Image Synthesizer Agent**
+- 🔁 **Feedback Generator Agent**
+
+The system supports **iterative refinement** so users can guide the creative process until the result feels uniquely theirs.
+
 
